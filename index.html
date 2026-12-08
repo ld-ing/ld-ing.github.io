@@ -12,8 +12,8 @@
   <link rel="canonical" href="https://liding.io/">
   <meta property="og:title" content="Li Ding · AI Control & Agent Safety">
   <meta property="og:description"
-    content="Understanding AI behavior, discovering unexpected risks, and making capable agents more trustworthy.">
-  <meta property="og:image" content="https://liding.io/images/profile.jpg">
+    content="Studying how AI agents behave, where unexpected risks emerge, and how discovery and RSI can advance AI safety and alignment.">
+  <meta property="og:image" content="https://liding.io/images/profile_portrait.jpg">
   <meta property="og:image:alt" content="Li Ding">
   <meta property="og:url" content="https://liding.io/">
   <meta property="og:type" content="website">
@@ -21,7 +21,7 @@
   <meta name="twitter:title" content="Li Ding · AI Control & Agent Safety">
   <meta name="twitter:description"
     content="Research on AI control, agent safety, and open-ended learning at Google DeepMind.">
-  <meta name="twitter:image" content="https://liding.io/images/profile.jpg">
+  <meta name="twitter:image" content="https://liding.io/images/profile_portrait.jpg">
   <link rel="icon" type="image/png" href="images/logos/favicon.png">
   <link rel="preconnect" href="https://fonts.googleapis.com">
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
@@ -61,114 +61,152 @@
               lang="zh">丁立</span></h1>
           <p class="intro-lead">I’m a researcher at <a href="https://deepmind.google/">Google DeepMind</a> working on AI
             control and agent safety.</p>
-          <p class="intro-description">I study how AI agents behave, where unexpected risks emerge, and how discovery and RSI can advance
-            AI safety and alignment.</p>
+          <p class="intro-description">I study how AI agents behave, where unexpected risks emerge, and how discovery
+            and <abbr title="Recursive Self-Improvement">RSI</abbr> can advance AI safety and alignment.</p>
           <ul class="social-links" aria-label="Find me online">
-            <li class="email-address">liding256@gmail.com</li>
-            <li><a href="https://scholar.google.com/citations?user=l7vkyR8AAAAJ&amp;hl=en">Scholar <span
+            <li>
+              <button class="email-copy" type="button" data-copy-email="liding256@gmail.com"
+                aria-label="Copy email address liding256@gmail.com">
+                <span>liding256@gmail.com</span>
+                <span class="copy-hint" aria-hidden="true">copy</span>
+              </button>
+            </li>
+            <li><a class="ext-link" href="https://scholar.google.com/citations?user=l7vkyR8AAAAJ&amp;hl=en">Scholar
+                <span class="arrow-ext" aria-hidden="true">↗</span></a></li>
+            <li><a class="ext-link" href="https://github.com/ld-ing">GitHub <span class="arrow-ext"
                   aria-hidden="true">↗</span></a></li>
-            <li><a href="https://github.com/ld-ing">GitHub <span aria-hidden="true">↗</span></a></li>
-            <li><a href="https://www.linkedin.com/in/liding256/">LinkedIn <span aria-hidden="true">↗</span></a></li>
+            <li><a class="ext-link" href="https://www.linkedin.com/in/liding256/">LinkedIn <span class="arrow-ext"
+                  aria-hidden="true">↗</span></a></li>
           </ul>
         </div>
         <figure class="portrait">
-          <img src="images/profile.jpg" alt="Li Ding" width="440" height="440" fetchpriority="high">
+          <img src="images/profile_portrait.jpg" alt="Li Ding" width="640" height="640" fetchpriority="high">
         </figure>
       </section>
+
       <section class="research-section" id="research" aria-labelledby="research-title">
         <div class="section-heading">
           <h2 id="research-title">Selected research</h2>
-          <a class="quiet-link" href="https://scholar.google.com/citations?user=l7vkyR8AAAAJ&amp;hl=en">All publications
-            <span aria-hidden="true">↗</span></a>
+          <a class="quiet-link ext-link" href="https://scholar.google.com/citations?user=l7vkyR8AAAAJ&amp;hl=en">All
+            publications <span class="arrow-ext" aria-hidden="true">↗</span></a>
         </div>
-        <article class="research-entry">
-          <div class="research-meta">
-            <span class="topic">AI safety</span>
-            <span>Safety report · 2026</span>
+
+        <div class="topo-card" id="research-topo" hidden>
+          <div class="topo-scroll">
+            <div class="topo-stage">
+              <canvas id="topo-canvas" aria-hidden="true"></canvas>
+              <svg id="topo-svg" viewBox="0 0 760 230" role="img"
+                aria-label="Topographic contour landscape of selected research and earlier publications"></svg>
+            </div>
           </div>
-          <div class="research-copy">
-            <h3><a href="https://storage.googleapis.com/deepmind-media/gemini/gemini_4_safety_report.pdf">Gemini 4 Argon
-                Safety &amp; Security Report</a></h3>
-            <p>Monitoring agent behavior and strengthening safeguards against misalignment in Gemini 4.</p>
-            <ul class="work-links" aria-label="Gemini 4 safety resources">
-              <li><a href="https://storage.googleapis.com/deepmind-media/gemini/gemini_4_safety_report.pdf">Report <span
-                    class="file-type">PDF</span> <span aria-hidden="true">↗</span></a></li>
-              <li><a
-                  href="https://blog.google/innovation-and-ai/technology/safety-security/gemini-4-model-safety-security/">Research
-                  blog <span aria-hidden="true">↗</span></a></li>
-            </ul>
+          <div class="topo-footer">
+            <span class="topo-title">Research topography <span class="topo-credit">(with Gemini 4 Neon)</span></span>
+            <span class="topo-readout" id="topo-readout" aria-live="polite"></span>
           </div>
-        </article>
-        <article class="research-entry">
-          <div class="research-meta">
-            <span class="topic">AI control</span>
-            <span>Research blog · 2026</span>
-          </div>
-          <div class="research-copy">
-            <h3><a href="https://deepmind.google/blog/securing-the-future-of-ai-agents/">Securing the future of AI
-                agents</a></h3>
-            <p>Research on monitoring and controlling increasingly capable AI agents.</p>
-            <ul class="work-links" aria-label="AI control research blog">
-              <li><a href="https://deepmind.google/blog/securing-the-future-of-ai-agents/">Research blog <span
-                    aria-hidden="true">↗</span></a></li>
-            </ul>
-          </div>
-        </article>
-        <article class="research-entry">
-          <div class="research-meta">
-            <span class="topic">Open-ended learning</span>
-            <span>ICML · 2024</span>
-          </div>
-          <div class="research-copy">
-            <h3><a href="qdhf/">Open-ended discovery with human feedback</a></h3>
-            <p>Helping AI discover a wider range of useful and creative solutions through human feedback.</p>
-            <ul class="work-links" aria-label="Quality Diversity through Human Feedback resources">
-              <li><a href="qdhf/">Project <span aria-hidden="true">↗</span></a></li>
-              <li><a href="https://arxiv.org/abs/2310.12103">Paper <span aria-hidden="true">↗</span></a></li>
-            </ul>
-          </div>
-        </article>
-        <article class="research-entry">
-          <div class="research-meta">
-            <span class="topic">Alignment</span>
-            <span>RLC · 2025</span>
-          </div>
-          <div class="research-copy">
-            <h3><a href="https://arxiv.org/abs/2406.15599">Learning from different human preferences</a></h3>
-            <p>Learning from human feedback while accounting for the different contexts and preferences people bring.
-            </p>
-            <ul class="work-links" aria-label="Pareto-Optimal Learning from Preferences resources">
-              <li><a href="https://arxiv.org/abs/2406.15599">Paper <span aria-hidden="true">↗</span></a></li>
-            </ul>
-          </div>
-        </article>
-        <article class="research-entry">
-          <div class="research-meta">
-            <span class="topic">Pretraining</span>
-            <span>Technical report · 2026</span>
-          </div>
-          <div class="research-copy">
-            <h3><a href="https://arxiv.org/abs/2607.02770">Gemma 4 Technical Report</a></h3>
-            <p>Pretraining and model design for efficient, capable open models.</p>
-            <ul class="work-links" aria-label="Gemma 4 technical report">
-              <li><a href="https://arxiv.org/abs/2607.02770">Report <span aria-hidden="true">↗</span></a></li>
-            </ul>
-          </div>
-        </article>
-        <article class="research-entry">
-          <div class="research-meta">
-            <span class="topic">Personalization</span>
-            <span>Preprint · 2026</span>
-          </div>
-          <div class="research-copy">
-            <h3><a href="https://arxiv.org/abs/2609.24979">Personalizing language models on-device</a></h3>
-            <p>Efficient ways to adapt language models to individual users on their own devices.</p>
-            <ul class="work-links" aria-label="On-device personalization resources">
-              <li><a href="https://arxiv.org/abs/2609.24979">Paper <span aria-hidden="true">↗</span></a></li>
-            </ul>
-          </div>
-        </article>
+        </div>
+
+        <div class="research-list" id="research-list">
+          <article class="research-entry" data-paper-id="gemini4">
+            <div class="research-meta">
+              <span class="topic">AI safety</span>
+              <span class="venue">Safety report · 2026</span>
+            </div>
+            <div class="research-copy">
+              <h3><a href="https://storage.googleapis.com/deepmind-media/gemini/gemini_4_safety_report.pdf">Gemini 4
+                  Argon Safety &amp; Security Report</a></h3>
+              <p>Monitoring agent behavior and strengthening safeguards against misalignment in Gemini 4.</p>
+              <ul class="work-links" aria-label="Gemini 4 safety resources">
+                <li><a class="ext-link"
+                    href="https://storage.googleapis.com/deepmind-media/gemini/gemini_4_safety_report.pdf">Report <span
+                      class="file-type">PDF</span> <span class="arrow-ext" aria-hidden="true">↗</span></a></li>
+                <li><a class="ext-link"
+                    href="https://blog.google/innovation-and-ai/technology/safety-security/gemini-4-model-safety-security/">Research
+                    blog <span class="arrow-ext" aria-hidden="true">↗</span></a></li>
+              </ul>
+            </div>
+          </article>
+
+          <article class="research-entry" data-paper-id="agents">
+            <div class="research-meta">
+              <span class="topic">AI control</span>
+              <span class="venue">Research blog · 2026</span>
+            </div>
+            <div class="research-copy">
+              <h3><a href="https://deepmind.google/blog/securing-the-future-of-ai-agents/">Securing the future of AI
+                  agents</a></h3>
+              <p>Research on monitoring and controlling increasingly capable AI agents.</p>
+              <ul class="work-links" aria-label="AI control research blog">
+                <li><a class="ext-link" href="https://deepmind.google/blog/securing-the-future-of-ai-agents/">Research
+                    blog <span class="arrow-ext" aria-hidden="true">↗</span></a></li>
+              </ul>
+            </div>
+          </article>
+
+          <article class="research-entry" data-paper-id="qdhf">
+            <div class="research-meta">
+              <span class="topic">Open-ended learning</span>
+              <span class="venue">ICML · 2024</span>
+            </div>
+            <div class="research-copy">
+              <h3><a href="qdhf/">Open-ended discovery with human feedback</a></h3>
+              <p>Helping AI discover a wider range of useful and creative solutions through human feedback.</p>
+              <ul class="work-links" aria-label="Quality Diversity through Human Feedback resources">
+                <li><a class="int-link" href="qdhf/">Project <span class="arrow-int" aria-hidden="true">→</span></a>
+                </li>
+                <li><a class="ext-link" href="https://arxiv.org/abs/2310.12103">Paper <span class="arrow-ext"
+                      aria-hidden="true">↗</span></a></li>
+              </ul>
+            </div>
+          </article>
+
+          <article class="research-entry" data-paper-id="pareto">
+            <div class="research-meta">
+              <span class="topic">Alignment</span>
+              <span class="venue">RLC · 2025</span>
+            </div>
+            <div class="research-copy">
+              <h3><a href="https://arxiv.org/abs/2406.15599">Learning from different human preferences</a></h3>
+              <p>Learning from human feedback while accounting for the different contexts and preferences people bring.
+              </p>
+              <ul class="work-links" aria-label="Pareto-Optimal Learning from Preferences resources">
+                <li><a class="ext-link" href="https://arxiv.org/abs/2406.15599">Paper <span class="arrow-ext"
+                      aria-hidden="true">↗</span></a></li>
+              </ul>
+            </div>
+          </article>
+
+          <article class="research-entry" data-paper-id="gemma4">
+            <div class="research-meta">
+              <span class="topic">Pretraining</span>
+              <span class="venue">Technical report · 2026</span>
+            </div>
+            <div class="research-copy">
+              <h3><a href="https://arxiv.org/abs/2607.02770">Gemma 4 Technical Report</a></h3>
+              <p>Pretraining and model design for efficient, capable open models.</p>
+              <ul class="work-links" aria-label="Gemma 4 technical report">
+                <li><a class="ext-link" href="https://arxiv.org/abs/2607.02770">Report <span class="arrow-ext"
+                      aria-hidden="true">↗</span></a></li>
+              </ul>
+            </div>
+          </article>
+
+          <article class="research-entry" data-paper-id="ondevice">
+            <div class="research-meta">
+              <span class="topic">Personalization</span>
+              <span class="venue">Preprint · 2026</span>
+            </div>
+            <div class="research-copy">
+              <h3><a href="https://arxiv.org/abs/2609.24979">Personalizing language models on-device</a></h3>
+              <p>Efficient ways to adapt language models to individual users on their own devices.</p>
+              <ul class="work-links" aria-label="On-device personalization resources">
+                <li><a class="ext-link" href="https://arxiv.org/abs/2609.24979">Paper <span class="arrow-ext"
+                      aria-hidden="true">↗</span></a></li>
+              </ul>
+            </div>
+          </article>
+        </div>
       </section>
+
       <section class="about-section" id="about" aria-labelledby="about-title">
         <h2 id="about-title">A little background</h2>
         <div class="about-copy">
@@ -179,26 +217,34 @@
               href="https://jeffclune.com/">Jeff Clune</a> and <a href="https://joellehman.com/">Joel Lehman</a>).</p>
           <p>At MIT, I worked on computer vision and autonomous vehicles. I also helped develop the MIT AI
             Podcast, now the <a href="https://lexfridman.com/podcast/">Lex Fridman Podcast</a>.</p>
-          <p class="open-source-links"><span>Open-source contributions</span>
-            <a href="https://github.com/google/gemma_pytorch">google/gemma_pytorch</a>
-            <a href="https://github.com/facebookresearch/d2go">facebookresearch/d2go</a>
-            <a href="https://github.com/icaros-usc/pyribs">pyribs</a>
-            <a href="https://github.com/lexfridman/mit-deep-learning">MIT Deep Learning</a>
-          </p>
+          <div class="open-source">
+            <span class="open-source-label">Open-source contributions</span>
+            <ul class="open-source-links">
+              <li><a class="repo-chip" href="https://github.com/google/gemma_pytorch">google/gemma_pytorch</a></li>
+              <li><a class="repo-chip" href="https://github.com/facebookresearch/d2go">facebookresearch/d2go</a></li>
+              <li><a class="repo-chip" href="https://github.com/icaros-usc/pyribs">pyribs</a></li>
+              <li><a class="repo-chip" href="https://github.com/lexfridman/mit-deep-learning">mit-deep-learning</a></li>
+            </ul>
+          </div>
         </div>
       </section>
+
       <section class="connect-section" id="connect" aria-labelledby="connect-title">
         <h2 id="connect-title">Connect</h2>
         <div class="connect-copy">
-          <p>I’m based in the SF Bay Area and happy to chat!</p>
+          <p>I’m based in the SF Bay Area and happy to chat — reach out at
+            <button class="inline-email-copy" type="button" data-copy-email="liding256@gmail.com"
+              aria-label="Copy email address liding256@gmail.com">liding256@gmail.com</button>.
+          </p>
         </div>
       </section>
     </main>
     <footer class="site-footer">
       <span>© <span id="copyright-year">2026</span> Li Ding</span>
-      <span>Updated November 2026</span>
+      <span>Updated December 2026</span>
     </footer>
   </div>
+  <div class="copy-toast" id="copy-toast" role="status" aria-live="polite"></div>
   <!-- Visitor analytics; keep the map widget hidden. -->
   <div hidden>
     <script type="text/javascript" id="mapmyvisitors"
